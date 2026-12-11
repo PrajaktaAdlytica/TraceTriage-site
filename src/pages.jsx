@@ -1,3 +1,4 @@
+import { Team } from "./Team";
 import React, { useEffect, useRef, useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import {
@@ -1048,6 +1049,7 @@ export function About() {
           ],
         ]}
       />
+      <Team />
       <section className="section container company-details">
         <span className="eyebrow">Company details</span>
         <div>
