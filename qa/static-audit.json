@@ -1,6 +1,6 @@
 {
   "date": "2026-10-10",
-  "routes": 47,
+  "routes": 48,
   "routePaths": [
     "/404",
     "/about",
@@ -47,10 +47,11 @@
     "/solutions",
     "/solutions/platform-engineering",
     "/solutions/sre-on-call",
+    "/team",
     "/trust",
     "/why-change"
   ],
-  "uniqueLocalTargets": 93,
+  "uniqueLocalTargets": 97,
   "issues": [],
   "expectedUnavailableIntroFonts": [
     "assets/fonts/rv-display.woff2",

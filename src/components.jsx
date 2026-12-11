@@ -477,7 +477,7 @@ export function Footer() {
         <div>
           <h4>Company</h4>
           <Link to="/about">About</Link>
-          <a href="/about#team">Team</a>
+          <a href="/team">Team</a>
           <Link to="/contact">Contact</Link>
           <Link to="/trust">Trust</Link>
           <Link to="/legal/privacy">Privacy</Link>

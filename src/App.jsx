@@ -1,3 +1,4 @@
+import { Team } from "./Team";
 import React, { useRef } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import { ExperienceProvider, Nav, Footer, usePageMotion } from "./components";
@@ -11,7 +12,8 @@ function Site() {
       <Nav />
       <main ref={ref} id="main" tabIndex="-1" key={pathname}>
         <Routes>
-          <Route path="/" element={<P.Home />} />
+          <Route path="/" element={<><P.Home /><Team showPageLink /></>} />
+          <Route path="/team" element={<Team standalone />} />
           <Route path="/why-change" element={<P.WhyChange />} />
           <Route path="/products" element={<P.ProductsPage />} />
           <Route path="/products/:slug" element={<P.ProductPage />} />

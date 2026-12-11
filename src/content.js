@@ -365,6 +365,7 @@ export const pageMeta = {
     "Workspace access.",
     "Access and tabletop options for TraceTriage.",
   ],
+  "/team": ["Team", "Meet the people behind the TraceTriage research preview."],
   "/about": [
     "A more accountable agent workflow.",
     "The principles behind TraceTriage.",
